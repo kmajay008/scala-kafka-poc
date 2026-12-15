@@ -1,0 +1,34 @@
+
+{
+  "type": "record",
+  "name": "Event",
+  "namespace": "com.poc.events",
+  "doc": "Common event contract for all Kafka producers and consumers",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "Unique order or business reference ID"
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "doc": "Producer identifier"
+    },
+    {
+      "name": "eventType",
+      "type": "string",
+      "doc": "Type of business event"
+    },
+    {
+      "name": "message",
+      "type": "string",
+      "doc": "Event description"
+    },
+    {
+      "name": "timestamp",
+      "type": "long",
+      "doc": "Event creation timestamp in epoch milliseconds"
+    }
+  ]
+}
